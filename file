@@ -1,0 +1,7 @@
+python mp3_duplicate_finder.py "C:\Users\mully\Music" --move "C:\Users\mully\Music\DUPLICATES"
+
+i guess that shows that this is tested and worked
+
+you have songs with different names but the same song 
+
+then here is your cure

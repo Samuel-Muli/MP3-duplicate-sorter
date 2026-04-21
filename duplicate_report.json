@@ -1,0 +1,64 @@
+{
+    "scanned_folder": "C:\\Users\\mully\\Music",
+    "total_files_found": 2231,
+    "duplicate_groups_found": 4,
+    "fingerprint_errors": [],
+    "groups": [
+        {
+            "fingerprint": "AQADtEmUaEkSRZEGAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA...",
+            "keep": {
+                "file": "C:\\Users\\mully\\Music\\Helicopter (128kbit_AAC).mp3",
+                "duration": 434.0
+            },
+            "duplicates": [
+                {
+                    "file": "C:\\Users\\mully\\Music\\Sam Mangwana (Congo RDC) - Colon Gentil (Classic 90's Soukous) (128kbit_AAC).mp3",
+                    "duration": 373.0,
+                    "moved_to": "C:\\Users\\mully\\Music\\DUPLICATES\\Sam Mangwana (Congo RDC) - Colon Gentil (Classic 90's Soukous) (128kbit_AAC).mp3"
+                }
+            ]
+        },
+        {
+            "fingerprint": "AQADtKOWJyGOeDvEN8KPMM-CHj_45Ee7JUdz4ceXpYYPJL2QJeuC_vgWvDgzPDii-9CoC-l_7EQe69BO...",
+            "keep": {
+                "file": "C:\\Users\\mully\\Music\\Madilu System - Nzele (audio) (128kbit_AAC).mp3",
+                "duration": 421.0
+            },
+            "duplicates": [
+                {
+                    "file": "C:\\Users\\mully\\Music\\Nzele (128kbit_AAC).mp3",
+                    "duration": 421.0,
+                    "moved_to": "C:\\Users\\mully\\Music\\DUPLICATES\\Nzele (128kbit_AAC).mp3"
+                }
+            ]
+        },
+        {
+            "fingerprint": "AQADtJK-xcSzYN-EB-cDXkjeHxeYzGJw6dtwTUf4oyGjo5QTfBv6Yz_y_dA3Bw794KMOMZM_XK4RPYOr...",
+            "keep": {
+                "file": "C:\\Users\\mully\\Music\\Mutheu (152kbit_Opus).mp3",
+                "duration": 381.0
+            },
+            "duplicates": [
+                {
+                    "file": "C:\\Users\\mully\\Music\\Mutheu Niwathelile (152kbit_Opus).mp3",
+                    "duration": 381.0,
+                    "moved_to": "C:\\Users\\mully\\Music\\DUPLICATES\\Mutheu Niwathelile (152kbit_Opus).mp3"
+                }
+            ]
+        },
+        {
+            "fingerprint": "AQADtMoSKUmUMA1-XDnCFFqvFPmF44efBMkRK8dzKqieoKlxPNKR_khufOioq0FTPvjQVkNzprgPHReO...",
+            "keep": {
+                "file": "C:\\Users\\mully\\Music\\Nduku NiWandesie (128kbit_AAC).mp3",
+                "duration": 480.0
+            },
+            "duplicates": [
+                {
+                    "file": "C:\\Users\\mully\\Music\\Nduku Ni Wandesie (128kbit_AAC).mp3",
+                    "duration": 480.0,
+                    "moved_to": "C:\\Users\\mully\\Music\\DUPLICATES\\Nduku Ni Wandesie (128kbit_AAC).mp3"
+                }
+            ]
+        }
+    ]
+}
