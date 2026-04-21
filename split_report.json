@@ -1,0 +1,1291 @@
+{
+    "scanned_folder": "C:\\Users\\mully\\Music\\DUPLICATES",
+    "total_files_scanned": 160,
+    "duplicates_found": 76,
+    "skipped": 84,
+    "errors": 0,
+    "threshold_used": 0.85,
+    "dry_run": false,
+    "results": [
+        {
+            "file": "C:\\Users\\mully\\Music\\DUPLICATES\\04 Rose Muhando - Akina Mama (160kbit_Opus).mp3",
+            "duration_seconds": 604.08,
+            "similarity_score": 0.8491,
+            "action": "skipped",
+            "backup": null,
+            "error": null
+        },
+        {
+            "file": "C:\\Users\\mully\\Music\\DUPLICATES\\2Pac, Snoop Dogg & Bob Marley \u2013 West Coast One Love (90s Rap x Reggae Motivational Anthem) (128kbit_AAC).mp3",
+            "duration_seconds": 678.22,
+            "similarity_score": 0.6373,
+            "action": "skipped",
+            "backup": null,
+            "error": null
+        },
+        {
+            "file": "C:\\Users\\mully\\Music\\DUPLICATES\\12 600 lettres (152kbit_Opus).mp3",
+            "duration_seconds": 733.86,
+            "similarity_score": 0.8472,
+            "action": "skipped",
+            "backup": null,
+            "error": null
+        },
+        {
+            "file": "C:\\Users\\mully\\Music\\DUPLICATES\\Abneli \u00a6 Bahati Bukuku \u00a6 Official Video (128kbit_AAC).mp3",
+            "duration_seconds": 561.89,
+            "similarity_score": 0.7166,
+            "action": "skipped",
+            "backup": null,
+            "error": null
+        },
+        {
+            "file": "C:\\Users\\mully\\Music\\DUPLICATES\\Acheni MUNGU Aitwe MUNGU By William Yilima (128kbit_AAC).mp3",
+            "duration_seconds": 533.0,
+            "similarity_score": 0.8441,
+            "action": "skipped",
+            "backup": null,
+            "error": null
+        },
+        {
+            "file": "C:\\Users\\mully\\Music\\DUPLICATES\\Affaire Kitikwala (128kbit_AAC).mp3",
+            "duration_seconds": 551.29,
+            "similarity_score": 0.8438,
+            "action": "skipped",
+            "backup": null,
+            "error": null
+        },
+        {
+            "file": "C:\\Users\\mully\\Music\\DUPLICATES\\Akamba part 1 and 2 Viva Makale (128kbit_AAC).mp3",
+            "duration_seconds": 564.45,
+            "similarity_score": 0.7891,
+            "action": "skipped",
+            "backup": null,
+            "error": null
+        },
+        {
+            "file": "C:\\Users\\mully\\Music\\DUPLICATES\\Alex Kasau Kisinga - Akitondo(Official video) (152kbit_Opus).mp3",
+            "duration_seconds": 599.93,
+            "similarity_score": 0.8343,
+            "action": "skipped",
+            "backup": null,
+            "error": null
+        },
+        {
+            "file": "C:\\Users\\mully\\Music\\DUPLICATES\\Ayant droit (128kbit_AAC).mp3",
+            "duration_seconds": 681.3,
+            "similarity_score": 0.7975,
+            "action": "skipped",
+            "backup": null,
+            "error": null
+        },
+        {
+            "file": "C:\\Users\\mully\\Music\\DUPLICATES\\Bahati Bukuku - Sitaki Tulaumiane (Official Music Video) (128kbit_AAC).mp3",
+            "duration_seconds": 527.6,
+            "similarity_score": 0.6892,
+            "action": "skipped",
+            "backup": null,
+            "error": null
+        },
+        {
+            "file": "C:\\Users\\mully\\Music\\DUPLICATES\\Bahati Bukuku Songa Mbele Song (128kbit_AAC).mp3",
+            "duration_seconds": 610.51,
+            "similarity_score": 0.788,
+            "action": "skipped",
+            "backup": null,
+            "error": null
+        },
+        {
+            "file": "C:\\Users\\mully\\Music\\DUPLICATES\\Bele;Ebale\u2044Ya Zai\u0308re\u2044Faute Ya Commerc\u0327ant (128kbit_AAC).mp3",
+            "duration_seconds": 763.9,
+            "similarity_score": 0.8308,
+            "action": "skipped",
+            "backup": null,
+            "error": null
+        },
+        {
+            "file": "C:\\Users\\mully\\Music\\DUPLICATES\\Bella Kombo ft. Evelyn Wanjiru & Neema Gospel Choir - Mungu Ni Mmoja (Official Video) (128kbit_AAC).mp3",
+            "duration_seconds": 549.8,
+            "similarity_score": 0.7876,
+            "action": "skipped",
+            "backup": null,
+            "error": null
+        },
+        {
+            "file": "C:\\Users\\mully\\Music\\DUPLICATES\\BETRAYAL IN THE CITY by Ken Wa Maria (OFFICIAL VIDEO 4k) (128kbit_AAC).mp3",
+            "duration_seconds": 560.33,
+            "similarity_score": 0.8477,
+            "action": "skipped",
+            "backup": null,
+            "error": null
+        },
+        {
+            "file": "C:\\Users\\mully\\Music\\DUPLICATES\\Bitoto (Johnny) (128kbit_AAC).mp3",
+            "duration_seconds": 637.6,
+            "similarity_score": 0.8071,
+            "action": "skipped",
+            "backup": null,
+            "error": null
+        },
+        {
+            "file": "C:\\Users\\mully\\Music\\DUPLICATES\\Boma Ngai, ngai na boma yo, tobomana (128kbit_AAC).mp3",
+            "duration_seconds": 598.26,
+            "similarity_score": 0.8488,
+            "action": "skipped",
+            "backup": null,
+            "error": null
+        },
+        {
+            "file": "C:\\Users\\mully\\Music\\DUPLICATES\\Charonyi Ni Wasi (160kbit_Opus).mp3",
+            "duration_seconds": 567.64,
+            "similarity_score": 0.7701,
+            "action": "skipped",
+            "backup": null,
+            "error": null
+        },
+        {
+            "file": "C:\\Users\\mully\\Music\\DUPLICATES\\Dupute Vs Dubia - Corona (128kbit_AAC).mp3",
+            "duration_seconds": 669.41,
+            "similarity_score": 0.8132,
+            "action": "skipped",
+            "backup": null,
+            "error": null
+        },
+        {
+            "file": "C:\\Users\\mully\\Music\\DUPLICATES\\Essence Of Worship ft Gladness Siyame -Wewe ni Baba (128kbit_AAC).mp3",
+            "duration_seconds": 594.1,
+            "similarity_score": 0.8306,
+            "action": "skipped",
+            "backup": null,
+            "error": null
+        },
+        {
+            "file": "C:\\Users\\mully\\Music\\DUPLICATES\\esta nikumbuke les wanyika.wmv (128kbit_AAC).mp3",
+            "duration_seconds": 658.52,
+            "similarity_score": 0.741,
+            "action": "skipped",
+            "backup": null,
+            "error": null
+        },
+        {
+            "file": "C:\\Users\\mully\\Music\\DUPLICATES\\Franco TPOK - Bimansha (128kbit_AAC).mp3",
+            "duration_seconds": 556.77,
+            "similarity_score": 0.7977,
+            "action": "skipped",
+            "backup": null,
+            "error": null
+        },
+        {
+            "file": "C:\\Users\\mully\\Music\\DUPLICATES\\Franco \u2044 Le TP OK Jazz - Makambo ezali bourreau (128kbit_AAC).mp3",
+            "duration_seconds": 767.5,
+            "similarity_score": 0.7795,
+            "action": "skipped",
+            "backup": null,
+            "error": null
+        },
+        {
+            "file": "C:\\Users\\mully\\Music\\DUPLICATES\\Hymnos 2 - Majina yote mazuri \u00a6Jehovah \u00a6 Dedo D Ft Naomi M (Live) (128kbit_AAC).mp3",
+            "duration_seconds": 578.35,
+            "similarity_score": 0.7206,
+            "action": "skipped",
+            "backup": null,
+            "error": null
+        },
+        {
+            "file": "C:\\Users\\mully\\Music\\DUPLICATES\\Isaac Hayes - I Stand Accused [LongVersion!] (128kbit_AAC).mp3",
+            "duration_seconds": 694.02,
+            "similarity_score": 0.6199,
+            "action": "skipped",
+            "backup": null,
+            "error": null
+        },
+        {
+            "file": "C:\\Users\\mully\\Music\\DUPLICATES\\kana Nicko official video (mumbi kambu) (128kbit_AAC).mp3",
+            "duration_seconds": 559.73,
+            "similarity_score": 0.6984,
+            "action": "skipped",
+            "backup": null,
+            "error": null
+        },
+        {
+            "file": "C:\\Users\\mully\\Music\\DUPLICATES\\Kinyambu - Kilumi Ki Muyo (Official Video) (128kbit_AAC).mp3",
+            "duration_seconds": 530.02,
+            "similarity_score": 0.7855,
+            "action": "skipped",
+            "backup": null,
+            "error": null
+        },
+        {
+            "file": "C:\\Users\\mully\\Music\\DUPLICATES\\Kinyambu - Wa Mbive Mutongoi (Official Video) (128kbit_AAC).mp3",
+            "duration_seconds": 529.35,
+            "similarity_score": 0.8464,
+            "action": "skipped",
+            "backup": null,
+            "error": null
+        },
+        {
+            "file": "C:\\Users\\mully\\Music\\DUPLICATES\\Layile (128kbit_AAC).mp3",
+            "duration_seconds": 692.9,
+            "similarity_score": 0.7745,
+            "action": "skipped",
+            "backup": null,
+            "error": null
+        },
+        {
+            "file": "C:\\Users\\mully\\Music\\DUPLICATES\\Les Wanyika   Amigo (128kbit_AAC).mp3",
+            "duration_seconds": 527.31,
+            "similarity_score": 0.8073,
+            "action": "skipped",
+            "backup": null,
+            "error": null
+        },
+        {
+            "file": "C:\\Users\\mully\\Music\\DUPLICATES\\Les Wanyika   Shilingi yaua new) (128kbit_AAC).mp3",
+            "duration_seconds": 565.21,
+            "similarity_score": 0.814,
+            "action": "skipped",
+            "backup": null,
+            "error": null
+        },
+        {
+            "file": "C:\\Users\\mully\\Music\\DUPLICATES\\Les Wanyika - Barua Yako\u00a6 Kasuku (152kbit_Opus).mp3",
+            "duration_seconds": 817.03,
+            "similarity_score": 0.7509,
+            "action": "skipped",
+            "backup": null,
+            "error": null
+        },
+        {
+            "file": "C:\\Users\\mully\\Music\\DUPLICATES\\Macelina (128kbit_AAC).mp3",
+            "duration_seconds": 607.69,
+            "similarity_score": 0.8221,
+            "action": "skipped",
+            "backup": null,
+            "error": null
+        },
+        {
+            "file": "C:\\Users\\mully\\Music\\DUPLICATES\\Madiabuana (152kbit_Opus).mp3",
+            "duration_seconds": 535.14,
+            "similarity_score": 0.8438,
+            "action": "skipped",
+            "backup": null,
+            "error": null
+        },
+        {
+            "file": "C:\\Users\\mully\\Music\\DUPLICATES\\Madilu System  - Aminata (Clip Officiel) (128kbit_AAC).mp3",
+            "duration_seconds": 652.1,
+            "similarity_score": 0.831,
+            "action": "skipped",
+            "backup": null,
+            "error": null
+        },
+        {
+            "file": "C:\\Users\\mully\\Music\\DUPLICATES\\Magali (128kbit_AAC).mp3",
+            "duration_seconds": 539.64,
+            "similarity_score": 0.8305,
+            "action": "skipped",
+            "backup": null,
+            "error": null
+        },
+        {
+            "file": "C:\\Users\\mully\\Music\\DUPLICATES\\Mamou (152kbit_Opus).mp3",
+            "duration_seconds": 662.73,
+            "similarity_score": 0.7632,
+            "action": "skipped",
+            "backup": null,
+            "error": null
+        },
+        {
+            "file": "C:\\Users\\mully\\Music\\DUPLICATES\\Mariah (128kbit_AAC).mp3",
+            "duration_seconds": 699.85,
+            "similarity_score": 0.0,
+            "action": "skipped",
+            "backup": null,
+            "error": null
+        },
+        {
+            "file": "C:\\Users\\mully\\Music\\DUPLICATES\\Martha Mwaipaja  - OMBI LANGU KWA MUNGU (Officia Video) (152kbit_Opus).mp3",
+            "duration_seconds": 550.79,
+            "similarity_score": 0.7978,
+            "action": "skipped",
+            "backup": null,
+            "error": null
+        },
+        {
+            "file": "C:\\Users\\mully\\Music\\DUPLICATES\\Martha Mwaipaja -Naiona Kesho (Offical video) (128kbit_AAC).mp3",
+            "duration_seconds": 553.98,
+            "similarity_score": 0.7956,
+            "action": "skipped",
+            "backup": null,
+            "error": null
+        },
+        {
+            "file": "C:\\Users\\mully\\Music\\DUPLICATES\\Martha Mwaipaja- NIFUNDISHE KUNYAMAZA (Official Video) (152kbit_Opus).mp3",
+            "duration_seconds": 585.51,
+            "similarity_score": 0.8423,
+            "action": "skipped",
+            "backup": null,
+            "error": null
+        },
+        {
+            "file": "C:\\Users\\mully\\Music\\DUPLICATES\\Matata ya mwasi na mobali esilaka te (feat. Sam Mangwana) (152kbit_Opus).mp3",
+            "duration_seconds": 542.64,
+            "similarity_score": 0.7593,
+            "action": "skipped",
+            "backup": null,
+            "error": null
+        },
+        {
+            "file": "C:\\Users\\mully\\Music\\DUPLICATES\\Maya (152kbit_Opus).mp3",
+            "duration_seconds": 627.3,
+            "similarity_score": 0.7794,
+            "action": "skipped",
+            "backup": null,
+            "error": null
+        },
+        {
+            "file": "C:\\Users\\mully\\Music\\DUPLICATES\\Mbanzi ya Kamundele (128kbit_AAC).mp3",
+            "duration_seconds": 593.87,
+            "similarity_score": 0.8299,
+            "action": "skipped",
+            "backup": null,
+            "error": null
+        },
+        {
+            "file": "C:\\Users\\mully\\Music\\DUPLICATES\\Mbaraka Mwinshehe - Mtaa Wa Saba (152kbit_Opus).mp3",
+            "duration_seconds": 532.01,
+            "similarity_score": 0.7571,
+            "action": "skipped",
+            "backup": null,
+            "error": null
+        },
+        {
+            "file": "C:\\Users\\mully\\Music\\DUPLICATES\\Mbete By David Munyao (Official video) (128kbit_AAC).mp3",
+            "duration_seconds": 569.99,
+            "similarity_score": 0.8342,
+            "action": "skipped",
+            "backup": null,
+            "error": null
+        },
+        {
+            "file": "C:\\Users\\mully\\Music\\DUPLICATES\\Mbilia Bel - Nakei Nai\u0308robi ('El Alambre') [Clip Officiel] (128kbit_AAC).mp3",
+            "duration_seconds": 545.33,
+            "similarity_score": 0.8086,
+            "action": "skipped",
+            "backup": null,
+            "error": null
+        },
+        {
+            "file": "C:\\Users\\mully\\Music\\DUPLICATES\\mbilia bel nadina swahili version HQ audio (128kbit_AAC).mp3",
+            "duration_seconds": 591.15,
+            "similarity_score": 0.8359,
+            "action": "skipped",
+            "backup": null,
+            "error": null
+        },
+        {
+            "file": "C:\\Users\\mully\\Music\\DUPLICATES\\Mfueni (152kbit_Opus).mp3",
+            "duration_seconds": 568.95,
+            "similarity_score": 0.7616,
+            "action": "skipped",
+            "backup": null,
+            "error": null
+        },
+        {
+            "file": "C:\\Users\\mully\\Music\\DUPLICATES\\Mpongo Love Ndaya (English) (152kbit_Opus).mp3",
+            "duration_seconds": 543.74,
+            "similarity_score": 0.8105,
+            "action": "skipped",
+            "backup": null,
+            "error": null
+        },
+        {
+            "file": "C:\\Users\\mully\\Music\\DUPLICATES\\Mouzi (128kbit_AAC).mp3",
+            "duration_seconds": 633.13,
+            "similarity_score": 0.8218,
+            "action": "skipped",
+            "backup": null,
+            "error": null
+        },
+        {
+            "file": "C:\\Users\\mully\\Music\\DUPLICATES\\Mumbi Kambu (128kbit_AAC).mp3",
+            "duration_seconds": 559.75,
+            "similarity_score": 0.6962,
+            "action": "skipped",
+            "backup": null,
+            "error": null
+        },
+        {
+            "file": "C:\\Users\\mully\\Music\\DUPLICATES\\Mutindi (128kbit_AAC).mp3",
+            "duration_seconds": 745.85,
+            "similarity_score": 0.0,
+            "action": "skipped",
+            "backup": null,
+            "error": null
+        },
+        {
+            "file": "C:\\Users\\mully\\Music\\DUPLICATES\\Mwenda Pole (128kbit_AAC).mp3",
+            "duration_seconds": 539.06,
+            "similarity_score": 0.7787,
+            "action": "skipped",
+            "backup": null,
+            "error": null
+        },
+        {
+            "file": "C:\\Users\\mully\\Music\\DUPLICATES\\Mwongeli (128kbit_AAC).mp3",
+            "duration_seconds": 581.51,
+            "similarity_score": 0.0,
+            "action": "skipped",
+            "backup": null,
+            "error": null
+        },
+        {
+            "file": "C:\\Users\\mully\\Music\\DUPLICATES\\Mzazi Wangu Mama (128kbit_AAC).mp3",
+            "duration_seconds": 582.79,
+            "similarity_score": 0.6814,
+            "action": "skipped",
+            "backup": null,
+            "error": null
+        },
+        {
+            "file": "C:\\Users\\mully\\Music\\DUPLICATES\\Nataka Nimjue Yesu \u00a6 Sounds of Afrika \u00a6 Best  Swahili Hymns of all time (128kbit_AAC).mp3",
+            "duration_seconds": 530.47,
+            "similarity_score": 0.5907,
+            "action": "skipped",
+            "backup": null,
+            "error": null
+        },
+        {
+            "file": "C:\\Users\\mully\\Music\\DUPLICATES\\NDIVYO ULIVYO - ROSE MUHANDO ( Official Audio) (128kbit_AAC).mp3",
+            "duration_seconds": 549.54,
+            "similarity_score": 0.7913,
+            "action": "skipped",
+            "backup": null,
+            "error": null
+        },
+        {
+            "file": "C:\\Users\\mully\\Music\\DUPLICATES\\Ngai evinya ketha niokwo - kinyambu boys band (official audio) (160kbit_Opus).mp3",
+            "duration_seconds": 533.08,
+            "similarity_score": 0.802,
+            "action": "skipped",
+            "backup": null,
+            "error": null
+        },
+        {
+            "file": "C:\\Users\\mully\\Music\\DUPLICATES\\Nganda Tosalaka Feti Lopango Bateka (128kbit_AAC).mp3",
+            "duration_seconds": 592.69,
+            "similarity_score": 0.8265,
+            "action": "skipped",
+            "backup": null,
+            "error": null
+        },
+        {
+            "file": "C:\\Users\\mully\\Music\\DUPLICATES\\Niiwa  Ngiwa (128kbit_AAC).mp3",
+            "duration_seconds": 699.17,
+            "similarity_score": 0.0,
+            "action": "skipped",
+            "backup": null,
+            "error": null
+        },
+        {
+            "file": "C:\\Users\\mully\\Music\\DUPLICATES\\Nimesamehewa \u00a6 Bahati Bukuku \u00a6 Official Audio (128kbit_AAC).mp3",
+            "duration_seconds": 568.35,
+            "similarity_score": 0.8252,
+            "action": "skipped",
+            "backup": null,
+            "error": null
+        },
+        {
+            "file": "C:\\Users\\mully\\Music\\DUPLICATES\\Orchestre Les Mangelepa - Embakasi (128kbit_AAC).mp3",
+            "duration_seconds": 569.57,
+            "similarity_score": 0.752,
+            "action": "skipped",
+            "backup": null,
+            "error": null
+        },
+        {
+            "file": "C:\\Users\\mully\\Music\\DUPLICATES\\Orchestre Shika Shika, 'Amba' (Parts 1 & 2) (152kbit_Opus).mp3",
+            "duration_seconds": 579.26,
+            "similarity_score": 0.7202,
+            "action": "skipped",
+            "backup": null,
+            "error": null
+        },
+        {
+            "file": "C:\\Users\\mully\\Music\\DUPLICATES\\Osiepe (128kbit_AAC).mp3",
+            "duration_seconds": 551.05,
+            "similarity_score": 0.7758,
+            "action": "skipped",
+            "backup": null,
+            "error": null
+        },
+        {
+            "file": "C:\\Users\\mully\\Music\\DUPLICATES\\Paulina (152kbit_Opus).mp3",
+            "duration_seconds": 574.2,
+            "similarity_score": 0.8318,
+            "action": "skipped",
+            "backup": null,
+            "error": null
+        },
+        {
+            "file": "C:\\Users\\mully\\Music\\DUPLICATES\\Pesa position na yo (128kbit_AAC).mp3",
+            "duration_seconds": 561.76,
+            "similarity_score": 0.8333,
+            "action": "skipped",
+            "backup": null,
+            "error": null
+        },
+        {
+            "file": "C:\\Users\\mully\\Music\\DUPLICATES\\Rehema Simfukwe - Chanzo (Official Music Video) SKIZA CODE - #812#786# (128kbit_AAC).mp3",
+            "duration_seconds": 573.81,
+            "similarity_score": 0.8053,
+            "action": "skipped",
+            "backup": null,
+            "error": null
+        },
+        {
+            "file": "C:\\Users\\mully\\Music\\DUPLICATES\\Sam Mangwana - Zala Sportif (128kbit_AAC).mp3",
+            "duration_seconds": 564.25,
+            "similarity_score": 0.834,
+            "action": "skipped",
+            "backup": null,
+            "error": null
+        },
+        {
+            "file": "C:\\Users\\mully\\Music\\DUPLICATES\\Seli-Ja (152kbit_Opus).mp3",
+            "duration_seconds": 551.71,
+            "similarity_score": 0.7776,
+            "action": "skipped",
+            "backup": null,
+            "error": null
+        },
+        {
+            "file": "C:\\Users\\mully\\Music\\DUPLICATES\\Shauri Yako (128kbit_AAC).mp3",
+            "duration_seconds": 565.24,
+            "similarity_score": 0.7385,
+            "action": "skipped",
+            "backup": null,
+            "error": null
+        },
+        {
+            "file": "C:\\Users\\mully\\Music\\DUPLICATES\\SHAURI YAKO with lyrics (Orchestra Super Mazembe) (128kbit_AAC).mp3",
+            "duration_seconds": 569.68,
+            "similarity_score": 0.7392,
+            "action": "skipped",
+            "backup": null,
+            "error": null
+        },
+        {
+            "file": "C:\\Users\\mully\\Music\\DUPLICATES\\Shilingi Yaua Tena Maua (128kbit_AAC).mp3",
+            "duration_seconds": 583.91,
+            "similarity_score": 0.7514,
+            "action": "skipped",
+            "backup": null,
+            "error": null
+        },
+        {
+            "file": "C:\\Users\\mully\\Music\\DUPLICATES\\Si Mimi by Super Wanyika (128kbit_AAC).mp3",
+            "duration_seconds": 540.19,
+            "similarity_score": 0.8279,
+            "action": "skipped",
+            "backup": null,
+            "error": null
+        },
+        {
+            "file": "C:\\Users\\mully\\Music\\DUPLICATES\\simaro lutumba masiya  -  affaire kitikwala (128kbit_AAC).mp3",
+            "duration_seconds": 551.52,
+            "similarity_score": 0.8435,
+            "action": "skipped",
+            "backup": null,
+            "error": null
+        },
+        {
+            "file": "C:\\Users\\mully\\Music\\DUPLICATES\\Simaro Massiya Lutumba - Maya (128kbit_AAC).mp3",
+            "duration_seconds": 633.23,
+            "similarity_score": 0.7573,
+            "action": "skipped",
+            "backup": null,
+            "error": null
+        },
+        {
+            "file": "C:\\Users\\mully\\Music\\DUPLICATES\\Soma Mwanangu Bony Mwaitege feat Bahati Bukuku (128kbit_AAC).mp3",
+            "duration_seconds": 535.62,
+            "similarity_score": 0.8335,
+            "action": "skipped",
+            "backup": null,
+            "error": null
+        },
+        {
+            "file": "C:\\Users\\mully\\Music\\DUPLICATES\\Super Wanyika - Matatizo Nimeyazoea Pt 1+2 (198X pole pole 7') Kiswahili (152kbit_Opus).mp3",
+            "duration_seconds": 586.66,
+            "similarity_score": 0.8419,
+            "action": "skipped",
+            "backup": null,
+            "error": null
+        },
+        {
+            "file": "C:\\Users\\mully\\Music\\DUPLICATES\\Testament ya Bowule (128kbit_AAC).mp3",
+            "duration_seconds": 584.91,
+            "similarity_score": 0.8387,
+            "action": "skipped",
+            "backup": null,
+            "error": null
+        },
+        {
+            "file": "C:\\Users\\mully\\Music\\DUPLICATES\\Testament Ya Bowule (152kbit_Opus).mp3",
+            "duration_seconds": 669.99,
+            "similarity_score": 0.8326,
+            "action": "skipped",
+            "backup": null,
+            "error": null
+        },
+        {
+            "file": "C:\\Users\\mully\\Music\\DUPLICATES\\Tpok Jazz - Mamou (160kbit_Opus).mp3",
+            "duration_seconds": 708.28,
+            "similarity_score": 0.7469,
+            "action": "skipped",
+            "backup": null,
+            "error": null
+        },
+        {
+            "file": "C:\\Users\\mully\\Music\\DUPLICATES\\VAU NGELANYONI NA SUMBIKA NA MUMBI(pacato worship) (128kbit_AAC).mp3",
+            "duration_seconds": 585.43,
+            "similarity_score": 0.8236,
+            "action": "skipped",
+            "backup": null,
+            "error": null
+        },
+        {
+            "file": "C:\\Users\\mully\\Music\\DUPLICATES\\Verre Casse (128kbit_AAC).mp3",
+            "duration_seconds": 555.1,
+            "similarity_score": 0.8159,
+            "action": "skipped",
+            "backup": null,
+            "error": null
+        },
+        {
+            "file": "C:\\Users\\mully\\Music\\DUPLICATES\\[OFFICIAL VIDEO] MUSYOKI KIKUMBI KIMANGU BOYS BAND - JOYCE NDUKU \u2044 BEST TOP NEW KAMBA SONG (160kbit_Opus).mp3",
+            "duration_seconds": 680.05,
+            "similarity_score": 0.8312,
+            "action": "skipped",
+            "backup": null,
+            "error": null
+        },
+        {
+            "file": "C:\\Users\\mully\\Music\\DUPLICATES\\[OOFFICIAL VIDEO] MUSYOKI KIKUMBI KIMANGU BOYS BAND - NDOMBOLO YA KIMANGU \u2044 BEST TOP NEW KAMBA SONG (128kbit_AAC).mp3",
+            "duration_seconds": 781.38,
+            "similarity_score": 0.8372,
+            "action": "skipped",
+            "backup": null,
+            "error": null
+        },
+        {
+            "file": "C:\\Users\\mully\\Music\\DUPLICATES\\06-Bahati Bukuku - Mapito (160kbit_Opus).mp3",
+            "duration_seconds": 570.46,
+            "similarity_score": 0.9487,
+            "action": "split",
+            "backup": "C:\\Users\\mully\\Music\\DUPLICATES\\06-Bahati Bukuku - Mapito (160kbit_Opus).mp3.backup",
+            "error": null
+        },
+        {
+            "file": "C:\\Users\\mully\\Music\\DUPLICATES\\ALEX KASAU KATOMBI-KASUVA(OFFICIAL 4K VIDEO) (128kbit_AAC).mp3",
+            "duration_seconds": 546.01,
+            "similarity_score": 0.8611,
+            "action": "split",
+            "backup": "C:\\Users\\mully\\Music\\DUPLICATES\\ALEX KASAU KATOMBI-KASUVA(OFFICIAL 4K VIDEO) (128kbit_AAC).mp3.backup",
+            "error": null
+        },
+        {
+            "file": "C:\\Users\\mully\\Music\\DUPLICATES\\Alex Kasau Katombi - Wasa Walangi (official video) (128kbit_AAC).mp3",
+            "duration_seconds": 619.78,
+            "similarity_score": 0.8646,
+            "action": "split",
+            "backup": "C:\\Users\\mully\\Music\\DUPLICATES\\Alex Kasau Katombi - Wasa Walangi (official video) (128kbit_AAC).mp3.backup",
+            "error": null
+        },
+        {
+            "file": "C:\\Users\\mully\\Music\\DUPLICATES\\ALEX KASAU KATOMBI-NGAI WANJA( OFFICIAL AUDIO) sms 'SKIZA 5805328' to 811 (128kbit_AAC).mp3",
+            "duration_seconds": 530.52,
+            "similarity_score": 0.8661,
+            "action": "split",
+            "backup": "C:\\Users\\mully\\Music\\DUPLICATES\\ALEX KASAU KATOMBI-NGAI WANJA( OFFICIAL AUDIO) sms 'SKIZA 5805328' to 811 (128kbit_AAC).mp3.backup",
+            "error": null
+        },
+        {
+            "file": "C:\\Users\\mully\\Music\\DUPLICATES\\Alex Kasau Katombi-Niina Ata (official video) (152kbit_Opus).mp3",
+            "duration_seconds": 537.0,
+            "similarity_score": 0.8942,
+            "action": "split",
+            "backup": "C:\\Users\\mully\\Music\\DUPLICATES\\Alex Kasau Katombi-Niina Ata (official video) (152kbit_Opus).mp3.backup",
+            "error": null
+        },
+        {
+            "file": "C:\\Users\\mully\\Music\\DUPLICATES\\Asanda Mutua Katuku (128kbit_AAC).mp3",
+            "duration_seconds": 551.29,
+            "similarity_score": 0.8973,
+            "action": "split",
+            "backup": "C:\\Users\\mully\\Music\\DUPLICATES\\Asanda Mutua Katuku (128kbit_AAC).mp3.backup",
+            "error": null
+        },
+        {
+            "file": "C:\\Users\\mully\\Music\\DUPLICATES\\APST. ABEDY MUSYOKI - K\u00dbTAMBYA-TAMBYA NA NGAI (OFFICIAL MUSIC VIDEO) (128kbit_AAC).mp3",
+            "duration_seconds": 574.62,
+            "similarity_score": 0.8951,
+            "action": "split",
+            "backup": "C:\\Users\\mully\\Music\\DUPLICATES\\APST. ABEDY MUSYOKI - K\u00dbTAMBYA-TAMBYA NA NGAI (OFFICIAL MUSIC VIDEO) (128kbit_AAC).mp3.backup",
+            "error": null
+        },
+        {
+            "file": "C:\\Users\\mully\\Music\\DUPLICATES\\Ben Mbatha (Kativui Mweene) - Mathangu Malindi (Official video) Sms SKIZA 5801579 to 811 (128kbit_AAC).mp3",
+            "duration_seconds": 530.23,
+            "similarity_score": 0.8582,
+            "action": "split",
+            "backup": "C:\\Users\\mully\\Music\\DUPLICATES\\Ben Mbatha (Kativui Mweene) - Mathangu Malindi (Official video) Sms SKIZA 5801579 to 811 (128kbit_AAC).mp3.backup",
+            "error": null
+        },
+        {
+            "file": "C:\\Users\\mully\\Music\\DUPLICATES\\Ben Mbatha (Kativui Mweene) - Mumbi Wakatuti (Official video) (152kbit_Opus).mp3",
+            "duration_seconds": 561.74,
+            "similarity_score": 0.8604,
+            "action": "split",
+            "backup": "C:\\Users\\mully\\Music\\DUPLICATES\\Ben Mbatha (Kativui Mweene) - Mumbi Wakatuti (Official video) (152kbit_Opus).mp3.backup",
+            "error": null
+        },
+        {
+            "file": "C:\\Users\\mully\\Music\\DUPLICATES\\Beyanga (152kbit_Opus).mp3",
+            "duration_seconds": 569.05,
+            "similarity_score": 0.8768,
+            "action": "split",
+            "backup": "C:\\Users\\mully\\Music\\DUPLICATES\\Beyanga (152kbit_Opus).mp3.backup",
+            "error": null
+        },
+        {
+            "file": "C:\\Users\\mully\\Music\\DUPLICATES\\Ben Mbatha (Kativui Mweene) - Yiima Ya Mavuti (Official Audio) Sms SKIZA 5802971 to 811 (128kbit_AAC).mp3",
+            "duration_seconds": 900.15,
+            "similarity_score": 0.9122,
+            "action": "split",
+            "backup": "C:\\Users\\mully\\Music\\DUPLICATES\\Ben Mbatha (Kativui Mweene) - Yiima Ya Mavuti (Official Audio) Sms SKIZA 5802971 to 811 (128kbit_AAC).mp3.backup",
+            "error": null
+        },
+        {
+            "file": "C:\\Users\\mully\\Music\\DUPLICATES\\Boureau des C\u0153urs (D\u00e9nis Bonyeme) - T.P. O.K. Jazz 1983 (but released in 1985) (128kbit_AAC).mp3",
+            "duration_seconds": 636.76,
+            "similarity_score": 0.8634,
+            "action": "split",
+            "backup": "C:\\Users\\mully\\Music\\DUPLICATES\\Boureau des C\u0153urs (D\u00e9nis Bonyeme) - T.P. O.K. Jazz 1983 (but released in 1985) (128kbit_AAC).mp3.backup",
+            "error": null
+        },
+        {
+            "file": "C:\\Users\\mully\\Music\\DUPLICATES\\Heshima Ya Dhahabu \u00a6 Bahati Bukuku \u00a6 Official Audio (128kbit_AAC).mp3",
+            "duration_seconds": 549.8,
+            "similarity_score": 0.8576,
+            "action": "split",
+            "backup": "C:\\Users\\mully\\Music\\DUPLICATES\\Heshima Ya Dhahabu \u00a6 Bahati Bukuku \u00a6 Official Audio (128kbit_AAC).mp3.backup",
+            "error": null
+        },
+        {
+            "file": "C:\\Users\\mully\\Music\\DUPLICATES\\Jackson Mutuvi by Misuuni \ud83d\udd25 (128kbit_AAC).mp3",
+            "duration_seconds": 555.02,
+            "similarity_score": 0.8669,
+            "action": "split",
+            "backup": "C:\\Users\\mully\\Music\\DUPLICATES\\Jackson Mutuvi by Misuuni \ud83d\udd25 (128kbit_AAC).mp3.backup",
+            "error": null
+        },
+        {
+            "file": "C:\\Users\\mully\\Music\\DUPLICATES\\Jeff Maithya (Karanga Lazima) - Ngulaw'a Ki (Official Video) (152kbit_Opus).mp3",
+            "duration_seconds": 545.23,
+            "similarity_score": 0.9076,
+            "action": "split",
+            "backup": "C:\\Users\\mully\\Music\\DUPLICATES\\Jeff Maithya (Karanga Lazima) - Ngulaw'a Ki (Official Video) (152kbit_Opus).mp3.backup",
+            "error": null
+        },
+        {
+            "file": "C:\\Users\\mully\\Music\\DUPLICATES\\Kana Nicko - Kuluta (Official Audio Visualizer) (128kbit_AAC).mp3",
+            "duration_seconds": 552.05,
+            "similarity_score": 0.9281,
+            "action": "split",
+            "backup": "C:\\Users\\mully\\Music\\DUPLICATES\\Kana Nicko - Kuluta (Official Audio Visualizer) (128kbit_AAC).mp3.backup",
+            "error": null
+        },
+        {
+            "file": "C:\\Users\\mully\\Music\\DUPLICATES\\Kanisa Catholic (128kbit_AAC).mp3",
+            "duration_seconds": 573.07,
+            "similarity_score": 0.9165,
+            "action": "split",
+            "backup": "C:\\Users\\mully\\Music\\DUPLICATES\\Kanisa Catholic (128kbit_AAC).mp3.backup",
+            "error": null
+        },
+        {
+            "file": "C:\\Users\\mully\\Music\\DUPLICATES\\Kelitu (128kbit_AAC).mp3",
+            "duration_seconds": 562.57,
+            "similarity_score": 0.9131,
+            "action": "split",
+            "backup": "C:\\Users\\mully\\Music\\DUPLICATES\\Kelitu (128kbit_AAC).mp3.backup",
+            "error": null
+        },
+        {
+            "file": "C:\\Users\\mully\\Music\\DUPLICATES\\KELITU-Maima (official audio) (128kbit_AAC).mp3",
+            "duration_seconds": 566.47,
+            "similarity_score": 0.9066,
+            "action": "split",
+            "backup": "C:\\Users\\mully\\Music\\DUPLICATES\\KELITU-Maima (official audio) (128kbit_AAC).mp3.backup",
+            "error": null
+        },
+        {
+            "file": "C:\\Users\\mully\\Music\\DUPLICATES\\Kinyambu - Shana Kowolilwe (Official Video) (152kbit_Opus).mp3",
+            "duration_seconds": 529.61,
+            "similarity_score": 0.8615,
+            "action": "split",
+            "backup": "C:\\Users\\mully\\Music\\DUPLICATES\\Kinyambu - Shana Kowolilwe (Official Video) (152kbit_Opus).mp3.backup",
+            "error": null
+        },
+        {
+            "file": "C:\\Users\\mully\\Music\\DUPLICATES\\Kuku Danger - Uthaithi wa Kivindu (Official Visualizer) (152kbit_Opus).mp3",
+            "duration_seconds": 528.95,
+            "similarity_score": 0.871,
+            "action": "split",
+            "backup": "C:\\Users\\mully\\Music\\DUPLICATES\\Kuku Danger - Uthaithi wa Kivindu (Official Visualizer) (152kbit_Opus).mp3.backup",
+            "error": null
+        },
+        {
+            "file": "C:\\Users\\mully\\Music\\DUPLICATES\\Kupasua Anga by Ken wa Maria (OFFICIAL VIDEO ) (152kbit_Opus).mp3",
+            "duration_seconds": 571.61,
+            "similarity_score": 0.9251,
+            "action": "split",
+            "backup": "C:\\Users\\mully\\Music\\DUPLICATES\\Kupasua Anga by Ken wa Maria (OFFICIAL VIDEO ) (152kbit_Opus).mp3.backup",
+            "error": null
+        },
+        {
+            "file": "C:\\Users\\mully\\Music\\DUPLICATES\\Kutonya Raha Nakuru by Ken wa Maria (OFFICIAL AUDIO) (128kbit_AAC).mp3",
+            "duration_seconds": 567.22,
+            "similarity_score": 0.8693,
+            "action": "split",
+            "backup": "C:\\Users\\mully\\Music\\DUPLICATES\\Kutonya Raha Nakuru by Ken wa Maria (OFFICIAL AUDIO) (128kbit_AAC).mp3.backup",
+            "error": null
+        },
+        {
+            "file": "C:\\Users\\mully\\Music\\DUPLICATES\\Lake Victoria (128kbit_AAC).mp3",
+            "duration_seconds": 640.6,
+            "similarity_score": 0.8728,
+            "action": "split",
+            "backup": "C:\\Users\\mully\\Music\\DUPLICATES\\Lake Victoria (128kbit_AAC).mp3.backup",
+            "error": null
+        },
+        {
+            "file": "C:\\Users\\mully\\Music\\DUPLICATES\\Les Rumeurs (Baiser ya Juda) (128kbit_AAC).mp3",
+            "duration_seconds": 742.19,
+            "similarity_score": 0.9267,
+            "action": "split",
+            "backup": "C:\\Users\\mully\\Music\\DUPLICATES\\Les Rumeurs (Baiser ya Juda) (128kbit_AAC).mp3.backup",
+            "error": null
+        },
+        {
+            "file": "C:\\Users\\mully\\Music\\DUPLICATES\\Majaribu \u00a6 Bahati Bukuku \u00a6 Official Audio (128kbit_AAC).mp3",
+            "duration_seconds": 528.48,
+            "similarity_score": 0.8686,
+            "action": "split",
+            "backup": "C:\\Users\\mully\\Music\\DUPLICATES\\Majaribu \u00a6 Bahati Bukuku \u00a6 Official Audio (128kbit_AAC).mp3.backup",
+            "error": null
+        },
+        {
+            "file": "C:\\Users\\mully\\Music\\DUPLICATES\\Mapenzi Kizunguzungu (128kbit_AAC).mp3",
+            "duration_seconds": 663.12,
+            "similarity_score": 0.8866,
+            "action": "split",
+            "backup": "C:\\Users\\mully\\Music\\DUPLICATES\\Mapenzi Kizunguzungu (128kbit_AAC).mp3.backup",
+            "error": null
+        },
+        {
+            "file": "C:\\Users\\mully\\Music\\DUPLICATES\\MAROON COMMANDOS BAND - Charonyi Ni Wasi(SHADES OF BENGA WEB SERIES) (128kbit_AAC).mp3",
+            "duration_seconds": 540.74,
+            "similarity_score": 0.9394,
+            "action": "split",
+            "backup": "C:\\Users\\mully\\Music\\DUPLICATES\\MAROON COMMANDOS BAND - Charonyi Ni Wasi(SHADES OF BENGA WEB SERIES) (128kbit_AAC).mp3.backup",
+            "error": null
+        },
+        {
+            "file": "C:\\Users\\mully\\Music\\DUPLICATES\\Mauta makuu by maima kithungovol12 (128kbit_AAC).mp3",
+            "duration_seconds": 532.64,
+            "similarity_score": 0.8663,
+            "action": "split",
+            "backup": "C:\\Users\\mully\\Music\\DUPLICATES\\Mauta makuu by maima kithungovol12 (128kbit_AAC).mp3.backup",
+            "error": null
+        },
+        {
+            "file": "C:\\Users\\mully\\Music\\DUPLICATES\\Mateso Yatta (152kbit_Opus).mp3",
+            "duration_seconds": 580.28,
+            "similarity_score": 0.8608,
+            "action": "split",
+            "backup": "C:\\Users\\mully\\Music\\DUPLICATES\\Mateso Yatta (152kbit_Opus).mp3.backup",
+            "error": null
+        },
+        {
+            "file": "C:\\Users\\mully\\Music\\DUPLICATES\\MBEE YI KINDU BY MISUUNI {OFFICIAL VIDEO} (152kbit_Opus).mp3",
+            "duration_seconds": 624.61,
+            "similarity_score": 0.8871,
+            "action": "split",
+            "backup": "C:\\Users\\mully\\Music\\DUPLICATES\\MBEE YI KINDU BY MISUUNI {OFFICIAL VIDEO} (152kbit_Opus).mp3.backup",
+            "error": null
+        },
+        {
+            "file": "C:\\Users\\mully\\Music\\DUPLICATES\\Mbilia Bel   Beyanga official video (128kbit_AAC).mp3",
+            "duration_seconds": 583.68,
+            "similarity_score": 0.8759,
+            "action": "split",
+            "backup": "C:\\Users\\mully\\Music\\DUPLICATES\\Mbilia Bel   Beyanga official video (128kbit_AAC).mp3.backup",
+            "error": null
+        },
+        {
+            "file": "C:\\Users\\mully\\Music\\DUPLICATES\\Mbilia Bel -  Nadina (Clip Officiel) (128kbit_AAC).mp3",
+            "duration_seconds": 590.84,
+            "similarity_score": 0.8658,
+            "action": "split",
+            "backup": "C:\\Users\\mully\\Music\\DUPLICATES\\Mbilia Bel -  Nadina (Clip Officiel) (128kbit_AAC).mp3.backup",
+            "error": null
+        },
+        {
+            "file": "C:\\Users\\mully\\Music\\DUPLICATES\\Mbilia Bel - Mobali Na Ngai Wana ('La Bollona') [Clip Officiel] (128kbit_AAC).mp3",
+            "duration_seconds": 661.84,
+            "similarity_score": 0.8908,
+            "action": "split",
+            "backup": "C:\\Users\\mully\\Music\\DUPLICATES\\Mbilia Bel - Mobali Na Ngai Wana ('La Bollona') [Clip Officiel] (128kbit_AAC).mp3.backup",
+            "error": null
+        },
+        {
+            "file": "C:\\Users\\mully\\Music\\DUPLICATES\\Mbilia Bel - Paka Wewe (Clip officiel) (128kbit_AAC).mp3",
+            "duration_seconds": 537.89,
+            "similarity_score": 0.8789,
+            "action": "split",
+            "backup": "C:\\Users\\mully\\Music\\DUPLICATES\\Mbilia Bel - Paka Wewe (Clip officiel) (128kbit_AAC).mp3.backup",
+            "error": null
+        },
+        {
+            "file": "C:\\Users\\mully\\Music\\DUPLICATES\\MBILIA BEL-BEYANGA \u00a6 #digital_cover (128kbit_AAC).mp3",
+            "duration_seconds": 568.27,
+            "similarity_score": 0.8801,
+            "action": "split",
+            "backup": "C:\\Users\\mully\\Music\\DUPLICATES\\MBILIA BEL-BEYANGA \u00a6 #digital_cover (128kbit_AAC).mp3.backup",
+            "error": null
+        },
+        {
+            "file": "C:\\Users\\mully\\Music\\DUPLICATES\\Mercy (128kbit_AAC).mp3",
+            "duration_seconds": 539.35,
+            "similarity_score": 0.8686,
+            "action": "split",
+            "backup": "C:\\Users\\mully\\Music\\DUPLICATES\\Mercy (128kbit_AAC).mp3.backup",
+            "error": null
+        },
+        {
+            "file": "C:\\Users\\mully\\Music\\DUPLICATES\\Mbithe King'ei Official 4K Video By  Misuuni Boys band (128kbit_AAC).mp3",
+            "duration_seconds": 668.39,
+            "similarity_score": 0.8527,
+            "action": "split",
+            "backup": "C:\\Users\\mully\\Music\\DUPLICATES\\Mbithe King'ei Official 4K Video By  Misuuni Boys band (128kbit_AAC).mp3.backup",
+            "error": null
+        },
+        {
+            "file": "C:\\Users\\mully\\Music\\DUPLICATES\\Minyongolitu (128kbit_AAC).mp3",
+            "duration_seconds": 563.12,
+            "similarity_score": 0.8649,
+            "action": "split",
+            "backup": "C:\\Users\\mully\\Music\\DUPLICATES\\Minyongolitu (128kbit_AAC).mp3.backup",
+            "error": null
+        },
+        {
+            "file": "C:\\Users\\mully\\Music\\DUPLICATES\\Mtu wa Nne  -  Kinondoni Revival Choir (Official Music Video). (128kbit_AAC).mp3",
+            "duration_seconds": 580.52,
+            "similarity_score": 0.8647,
+            "action": "split",
+            "backup": "C:\\Users\\mully\\Music\\DUPLICATES\\Mtu wa Nne  -  Kinondoni Revival Choir (Official Music Video). (128kbit_AAC).mp3.backup",
+            "error": null
+        },
+        {
+            "file": "C:\\Users\\mully\\Music\\DUPLICATES\\Mumbi, Pt. 2 (128kbit_AAC).mp3",
+            "duration_seconds": 587.36,
+            "similarity_score": 0.8951,
+            "action": "split",
+            "backup": "C:\\Users\\mully\\Music\\DUPLICATES\\Mumbi, Pt. 2 (128kbit_AAC).mp3.backup",
+            "error": null
+        },
+        {
+            "file": "C:\\Users\\mully\\Music\\DUPLICATES\\Nanga (128kbit_AAC).mp3",
+            "duration_seconds": 583.26,
+            "similarity_score": 0.8601,
+            "action": "split",
+            "backup": "C:\\Users\\mully\\Music\\DUPLICATES\\Nanga (128kbit_AAC).mp3.backup",
+            "error": null
+        },
+        {
+            "file": "C:\\Users\\mully\\Music\\DUPLICATES\\Namiswi mosapi (128kbit_AAC).mp3",
+            "duration_seconds": 610.93,
+            "similarity_score": 0.8706,
+            "action": "split",
+            "backup": "C:\\Users\\mully\\Music\\DUPLICATES\\Namiswi mosapi (128kbit_AAC).mp3.backup",
+            "error": null
+        },
+        {
+            "file": "C:\\Users\\mully\\Music\\DUPLICATES\\NDOTO  NTHUKU  Mr.wise ft Wana Ngombo Official Audio (128kbit_AAC).mp3",
+            "duration_seconds": 525.4,
+            "similarity_score": 0.8632,
+            "action": "split",
+            "backup": "C:\\Users\\mully\\Music\\DUPLICATES\\NDOTO  NTHUKU  Mr.wise ft Wana Ngombo Official Audio (128kbit_AAC).mp3.backup",
+            "error": null
+        },
+        {
+            "file": "C:\\Users\\mully\\Music\\DUPLICATES\\Ndoa ya Machozi (128kbit_AAC).mp3",
+            "duration_seconds": 675.66,
+            "similarity_score": 0.9366,
+            "action": "split",
+            "backup": "C:\\Users\\mully\\Music\\DUPLICATES\\Ndoa ya Machozi (128kbit_AAC).mp3.backup",
+            "error": null
+        },
+        {
+            "file": "C:\\Users\\mully\\Music\\DUPLICATES\\NISAMEHE (128kbit_AAC).mp3",
+            "duration_seconds": 526.73,
+            "similarity_score": 0.8637,
+            "action": "split",
+            "backup": "C:\\Users\\mully\\Music\\DUPLICATES\\NISAMEHE (128kbit_AAC).mp3.backup",
+            "error": null
+        },
+        {
+            "file": "C:\\Users\\mully\\Music\\DUPLICATES\\NITWOOKA INGI BY MISUUNI BAND{OFFICIAL VIDEO} (128kbit_AAC).mp3",
+            "duration_seconds": 607.01,
+            "similarity_score": 0.881,
+            "action": "split",
+            "backup": "C:\\Users\\mully\\Music\\DUPLICATES\\NITWOOKA INGI BY MISUUNI BAND{OFFICIAL VIDEO} (128kbit_AAC).mp3.backup",
+            "error": null
+        },
+        {
+            "file": "C:\\Users\\mully\\Music\\DUPLICATES\\Safari Ya Nsooma (128kbit_AAC).mp3",
+            "duration_seconds": 539.56,
+            "similarity_score": 0.8795,
+            "action": "split",
+            "backup": "C:\\Users\\mully\\Music\\DUPLICATES\\Safari Ya Nsooma (128kbit_AAC).mp3.backup",
+            "error": null
+        },
+        {
+            "file": "C:\\Users\\mully\\Music\\DUPLICATES\\Sam Mangwana - Suzanna (128kbit_AAC).mp3",
+            "duration_seconds": 568.45,
+            "similarity_score": 0.8807,
+            "action": "split",
+            "backup": "C:\\Users\\mully\\Music\\DUPLICATES\\Sam Mangwana - Suzanna (128kbit_AAC).mp3.backup",
+            "error": null
+        },
+        {
+            "file": "C:\\Users\\mully\\Music\\DUPLICATES\\SHOCK  3  ~ SOMA MWIITU WAKWA (Alice Mwende) \ud83d\udd25\ud83d\udd25\ud83d\udd25 (128kbit_AAC).mp3",
+            "duration_seconds": 548.34,
+            "similarity_score": 0.88,
+            "action": "split",
+            "backup": "C:\\Users\\mully\\Music\\DUPLICATES\\SHOCK  3  ~ SOMA MWIITU WAKWA (Alice Mwende) \ud83d\udd25\ud83d\udd25\ud83d\udd25 (128kbit_AAC).mp3.backup",
+            "error": null
+        },
+        {
+            "file": "C:\\Users\\mully\\Music\\DUPLICATES\\SIDE MIRROR - MBETE MWEENE (OFFICIAL 4K VIDEO) FOR SUPPORT (0713324769) (152kbit_Opus).mp3",
+            "duration_seconds": 625.35,
+            "similarity_score": 0.9267,
+            "action": "split",
+            "backup": "C:\\Users\\mully\\Music\\DUPLICATES\\SIDE MIRROR - MBETE MWEENE (OFFICIAL 4K VIDEO) FOR SUPPORT (0713324769) (152kbit_Opus).mp3.backup",
+            "error": null
+        },
+        {
+            "file": "C:\\Users\\mully\\Music\\DUPLICATES\\sitaki uniambie (152kbit_Opus).mp3",
+            "duration_seconds": 536.48,
+            "similarity_score": 0.8602,
+            "action": "split",
+            "backup": "C:\\Users\\mully\\Music\\DUPLICATES\\sitaki uniambie (152kbit_Opus).mp3.backup",
+            "error": null
+        },
+        {
+            "file": "C:\\Users\\mully\\Music\\DUPLICATES\\Tala merci bapesa na mbwa (128kbit_AAC).mp3",
+            "duration_seconds": 589.19,
+            "similarity_score": 0.9143,
+            "action": "split",
+            "backup": "C:\\Users\\mully\\Music\\DUPLICATES\\Tala merci bapesa na mbwa (128kbit_AAC).mp3.backup",
+            "error": null
+        },
+        {
+            "file": "C:\\Users\\mully\\Music\\DUPLICATES\\Tala Merci Bapesaka Na Mbwa (128kbit_AAC).mp3",
+            "duration_seconds": 658.65,
+            "similarity_score": 0.9089,
+            "action": "split",
+            "backup": "C:\\Users\\mully\\Music\\DUPLICATES\\Tala Merci Bapesaka Na Mbwa (128kbit_AAC).mp3.backup",
+            "error": null
+        },
+        {
+            "file": "C:\\Users\\mully\\Music\\DUPLICATES\\TISA TISA - TUMYA (OFFICIAL AUDIO) (128kbit_AAC).mp3",
+            "duration_seconds": 564.56,
+            "similarity_score": 0.8938,
+            "action": "split",
+            "backup": "C:\\Users\\mully\\Music\\DUPLICATES\\TISA TISA - TUMYA (OFFICIAL AUDIO) (128kbit_AAC).mp3.backup",
+            "error": null
+        },
+        {
+            "file": "C:\\Users\\mully\\Music\\DUPLICATES\\Tokoma ba Camarade Pamba (152kbit_Opus).mp3",
+            "duration_seconds": 731.59,
+            "similarity_score": 0.8949,
+            "action": "split",
+            "backup": "C:\\Users\\mully\\Music\\DUPLICATES\\Tokoma ba Camarade Pamba (152kbit_Opus).mp3.backup",
+            "error": null
+        },
+        {
+            "file": "C:\\Users\\mully\\Music\\DUPLICATES\\TWIAMBA NAI BY MISUUNI BAND { OFFICIAL VIDEO} VIDEO BY REAL FOCUS MEDIA (128kbit_AAC).mp3",
+            "duration_seconds": 581.38,
+            "similarity_score": 0.8759,
+            "action": "split",
+            "backup": "C:\\Users\\mully\\Music\\DUPLICATES\\TWIAMBA NAI BY MISUUNI BAND { OFFICIAL VIDEO} VIDEO BY REAL FOCUS MEDIA (128kbit_AAC).mp3.backup",
+            "error": null
+        },
+        {
+            "file": "C:\\Users\\mully\\Music\\DUPLICATES\\umui behind the scenes (128kbit_AAC).mp3",
+            "duration_seconds": 600.35,
+            "similarity_score": 0.8588,
+            "action": "split",
+            "backup": "C:\\Users\\mully\\Music\\DUPLICATES\\umui behind the scenes (128kbit_AAC).mp3.backup",
+            "error": null
+        },
+        {
+            "file": "C:\\Users\\mully\\Music\\DUPLICATES\\Undu Wa Mundu (128kbit_AAC).mp3",
+            "duration_seconds": 539.35,
+            "similarity_score": 0.886,
+            "action": "split",
+            "backup": "C:\\Users\\mully\\Music\\DUPLICATES\\Undu Wa Mundu (128kbit_AAC).mp3.backup",
+            "error": null
+        },
+        {
+            "file": "C:\\Users\\mully\\Music\\DUPLICATES\\Vaccination (128kbit_AAC).mp3",
+            "duration_seconds": 577.8,
+            "similarity_score": 0.8526,
+            "action": "split",
+            "backup": "C:\\Users\\mully\\Music\\DUPLICATES\\Vaccination (128kbit_AAC).mp3.backup",
+            "error": null
+        },
+        {
+            "file": "C:\\Users\\mully\\Music\\DUPLICATES\\VAIKYENE KIYE OFFICIAL VIDEO BY MISUUNI BAND (128kbit_AAC).mp3",
+            "duration_seconds": 597.45,
+            "similarity_score": 0.8707,
+            "action": "split",
+            "backup": "C:\\Users\\mully\\Music\\DUPLICATES\\VAIKYENE KIYE OFFICIAL VIDEO BY MISUUNI BAND (128kbit_AAC).mp3.backup",
+            "error": null
+        },
+        {
+            "file": "C:\\Users\\mully\\Music\\DUPLICATES\\WILBERFORCE MUSYOKA- NANGA ( OFFICIAL VIDEO)  sms Skiza 5021843 to 811 (128kbit_AAC).mp3",
+            "duration_seconds": 583.26,
+            "similarity_score": 0.8587,
+            "action": "split",
+            "backup": "C:\\Users\\mully\\Music\\DUPLICATES\\WILBERFORCE MUSYOKA- NANGA ( OFFICIAL VIDEO)  sms Skiza 5021843 to 811 (128kbit_AAC).mp3.backup",
+            "error": null
+        },
+        {
+            "file": "C:\\Users\\mully\\Music\\DUPLICATES\\[OFFICIAL VIDEO] KELVIN MUSOI - KASORO KA KYEE ! (128kbit_AAC).mp3",
+            "duration_seconds": 747.34,
+            "similarity_score": 0.8739,
+            "action": "split",
+            "backup": "C:\\Users\\mully\\Music\\DUPLICATES\\[OFFICIAL VIDEO] KELVIN MUSOI - KASORO KA KYEE ! (128kbit_AAC).mp3.backup",
+            "error": null
+        },
+        {
+            "file": "C:\\Users\\mully\\Music\\DUPLICATES\\[OFFICIAL VIDEO] KELVIN MUSOI KASORO - KOFFI ANNAN RIVER ROAD (128kbit_AAC).mp3",
+            "duration_seconds": 731.82,
+            "similarity_score": 0.9025,
+            "action": "split",
+            "backup": "C:\\Users\\mully\\Music\\DUPLICATES\\[OFFICIAL VIDEO] KELVIN MUSOI KASORO - KOFFI ANNAN RIVER ROAD (128kbit_AAC).mp3.backup",
+            "error": null
+        },
+        {
+            "file": "C:\\Users\\mully\\Music\\DUPLICATES\\[OFFICIAL VIDEO] KELVIN MUSOI KASORO - MUTUI MUSEO (128kbit_AAC).mp3",
+            "duration_seconds": 745.8,
+            "similarity_score": 0.8702,
+            "action": "split",
+            "backup": "C:\\Users\\mully\\Music\\DUPLICATES\\[OFFICIAL VIDEO] KELVIN MUSOI KASORO - MUTUI MUSEO (128kbit_AAC).mp3.backup",
+            "error": null
+        },
+        {
+            "file": "C:\\Users\\mully\\Music\\DUPLICATES\\[OFFICIAL VIDEO] KELVIN MUSOI KASORO - SHAMBIKI MALINDI (128kbit_AAC).mp3",
+            "duration_seconds": 763.66,
+            "similarity_score": 0.8907,
+            "action": "split",
+            "backup": "C:\\Users\\mully\\Music\\DUPLICATES\\[OFFICIAL VIDEO] KELVIN MUSOI KASORO - SHAMBIKI MALINDI (128kbit_AAC).mp3.backup",
+            "error": null
+        },
+        {
+            "file": "C:\\Users\\mully\\Music\\DUPLICATES\\[OFFICIAL VIDEO] KELVIN MUSOI KASORO - SOMBA JNR IW'A NTHI (128kbit_AAC).mp3",
+            "duration_seconds": 753.16,
+            "similarity_score": 0.8837,
+            "action": "split",
+            "backup": "C:\\Users\\mully\\Music\\DUPLICATES\\[OFFICIAL VIDEO] KELVIN MUSOI KASORO - SOMBA JNR IW'A NTHI (128kbit_AAC).mp3.backup",
+            "error": null
+        },
+        {
+            "file": "C:\\Users\\mully\\Music\\DUPLICATES\\[OFFICIAL VIDEO] KELVIN MUSOI KASORO - YIIA MWONGELI (128kbit_AAC).mp3",
+            "duration_seconds": 658.5,
+            "similarity_score": 0.8993,
+            "action": "split",
+            "backup": "C:\\Users\\mully\\Music\\DUPLICATES\\[OFFICIAL VIDEO] KELVIN MUSOI KASORO - YIIA MWONGELI (128kbit_AAC).mp3.backup",
+            "error": null
+        },
+        {
+            "file": "C:\\Users\\mully\\Music\\DUPLICATES\\[OFFICIAL VIDEO] KIJANA MUMO - EKO KILUNDA \u2044 BEST TOP NEW KAMBA SONG (160kbit_Opus).mp3",
+            "duration_seconds": 605.02,
+            "similarity_score": 0.9151,
+            "action": "split",
+            "backup": "C:\\Users\\mully\\Music\\DUPLICATES\\[OFFICIAL VIDEO] KIJANA MUMO - EKO KILUNDA \u2044 BEST TOP NEW KAMBA SONG (160kbit_Opus).mp3.backup",
+            "error": null
+        },
+        {
+            "file": "C:\\Users\\mully\\Music\\DUPLICATES\\[OFFICIAL VIDEO] KIJANA MUMO - KAVITHUA \u2044 BEST TOP NEW KAMBA SONG (160kbit_Opus).mp3",
+            "duration_seconds": 605.88,
+            "similarity_score": 0.9256,
+            "action": "split",
+            "backup": "C:\\Users\\mully\\Music\\DUPLICATES\\[OFFICIAL VIDEO] KIJANA MUMO - KAVITHUA \u2044 BEST TOP NEW KAMBA SONG (160kbit_Opus).mp3.backup",
+            "error": null
+        },
+        {
+            "file": "C:\\Users\\mully\\Music\\DUPLICATES\\[OFFICIAL VIDEO] KIJANA MUMO - KIUMO NA UOI \u2044 BEST TOP NEW KAMBA SONG (152kbit_Opus).mp3",
+            "duration_seconds": 630.41,
+            "similarity_score": 0.8571,
+            "action": "split",
+            "backup": "C:\\Users\\mully\\Music\\DUPLICATES\\[OFFICIAL VIDEO] KIJANA MUMO - KIUMO NA UOI \u2044 BEST TOP NEW KAMBA SONG (152kbit_Opus).mp3.backup",
+            "error": null
+        },
+        {
+            "file": "C:\\Users\\mully\\Music\\DUPLICATES\\[OFFICIAL VIDEO] KIJANA MUMO - MONICAH \u2044 BEST TOP NEW KAMBA SONG (152kbit_Opus).mp3",
+            "duration_seconds": 693.94,
+            "similarity_score": 0.9207,
+            "action": "split",
+            "backup": "C:\\Users\\mully\\Music\\DUPLICATES\\[OFFICIAL VIDEO] KIJANA MUMO - MONICAH \u2044 BEST TOP NEW KAMBA SONG (152kbit_Opus).mp3.backup",
+            "error": null
+        },
+        {
+            "file": "C:\\Users\\mully\\Music\\DUPLICATES\\[OFFICIAL VIDEO] KIJANA MUMO - MWENDWA MWELU \u2044 BEST TOP NEW KAMBA SONG (152kbit_Opus).mp3",
+            "duration_seconds": 611.63,
+            "similarity_score": 0.8702,
+            "action": "split",
+            "backup": "C:\\Users\\mully\\Music\\DUPLICATES\\[OFFICIAL VIDEO] KIJANA MUMO - MWENDWA MWELU \u2044 BEST TOP NEW KAMBA SONG (152kbit_Opus).mp3.backup",
+            "error": null
+        },
+        {
+            "file": "C:\\Users\\mully\\Music\\DUPLICATES\\[OFFICIAL VIDEO] KIJANA MUMO - NYINYA WA NDETEI \u2044 BEST TOP NEW KAMBA SONG (152kbit_Opus).mp3",
+            "duration_seconds": 626.18,
+            "similarity_score": 0.9424,
+            "action": "split",
+            "backup": "C:\\Users\\mully\\Music\\DUPLICATES\\[OFFICIAL VIDEO] KIJANA MUMO - NYINYA WA NDETEI \u2044 BEST TOP NEW KAMBA SONG (152kbit_Opus).mp3.backup",
+            "error": null
+        },
+        {
+            "file": "C:\\Users\\mully\\Music\\DUPLICATES\\[OFFICIAL VIDEO] KIJANA MUMO - PHILLIP \u2044 BEST TOP NEW KAMBA SONG (160kbit_Opus).mp3",
+            "duration_seconds": 609.1,
+            "similarity_score": 0.9325,
+            "action": "split",
+            "backup": "C:\\Users\\mully\\Music\\DUPLICATES\\[OFFICIAL VIDEO] KIJANA MUMO - PHILLIP \u2044 BEST TOP NEW KAMBA SONG (160kbit_Opus).mp3.backup",
+            "error": null
+        },
+        {
+            "file": "C:\\Users\\mully\\Music\\DUPLICATES\\[OFFICIAL VIDEO] MUSYOKI KIKUMBI KIMANGU BOYS BAND - AHSANTE LESOI \u2044 BEST TOP NEW KAMBA SONG (160kbit_Opus).mp3",
+            "duration_seconds": 631.46,
+            "similarity_score": 0.8603,
+            "action": "split",
+            "backup": "C:\\Users\\mully\\Music\\DUPLICATES\\[OFFICIAL VIDEO] MUSYOKI KIKUMBI KIMANGU BOYS BAND - AHSANTE LESOI \u2044 BEST TOP NEW KAMBA SONG (160kbit_Opus).mp3.backup",
+            "error": null
+        }
+    ]
+}
